@@ -1,0 +1,9 @@
+# build output
+*.o
+mysh
+# python
+__pycache__/
+.pytest_cache/
+*.gcda
+*.gcno
+*.gcov
